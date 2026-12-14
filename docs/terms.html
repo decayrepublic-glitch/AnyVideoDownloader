@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Terms &amp; Conditions — Any Video Downloader</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="config.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./">Any Video Downloader</a>
+      <nav class="nav-links">
+        <a href="./">Home</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="refund.html">Refunds</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="legal-doc">
+      <h1>Terms &amp; Conditions</h1>
+      <p><strong>Effective Date:</strong> December 14, 2026<br />
+      <strong>Operator:</strong> <span class="dev-name">Beethoven Hrangkhawl</span> ("we", "us", "our")</p>
+
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        By downloading, installing, or purchasing a Pro license for <strong>Any Video Downloader</strong> ("the App"),
+        you agree to these Terms &amp; Conditions. If you do not agree, do not use the App.
+      </p>
+
+      <h2>2. License Grant</h2>
+      <p>
+        The Free Edition is licensed for personal, non-commercial use. Purchasing the <strong>Pro Lifetime</strong>
+        upgrade ($4.99 USD one-time payment) grants you a personal, non-transferable, lifetime license to unlock
+        Pro features (such as 4K/1080p downloads and an ad-free experience) inside the App.
+      </p>
+
+      <h2>3. Lawful &amp; Acceptable Use</h2>
+      <p>
+        You are solely responsible for the links you enter and the files you save. You agree to use the App only to
+        download media that you own, media licensed under Creative Commons or public domain, or content for which
+        you have explicit permission from the rights holder. You must not use the App to infringe copyrights or
+        circumvent digital rights management (DRM).
+      </p>
+
+      <h2>4. Payments &amp; Merchant of Record</h2>
+      <p>
+        Our order process is conducted by our online reseller <strong>Paddle.com</strong>. Paddle.com is the
+        Merchant of Record for all our orders. Paddle provides all customer service inquiries related to billing
+        and handles returns and taxes.
+      </p>
+
+      <h2>5. Disclaimer &amp; Limitation of Liability</h2>
+      <p>
+        The App is provided "as is" without warranties of any kind. Because third-party websites may change their
+        formats at any time, uninterrupted compatibility with every external website cannot be guaranteed. To the
+        maximum extent permitted by law, our total liability is limited to the amount you paid for the Pro license.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        Questions about these Terms? Contact us at
+        <a class="support-link" href="mailto:hrangkhawlbeethoven17@gmail.com">hrangkhawlbeethoven17@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> <span class="dev-name">Beethoven Hrangkhawl</span></div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="refund.html">Refund Policy</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const cfg = window.AVD_CONFIG || {};
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+    document.querySelectorAll(".dev-name").forEach(el => { if (cfg.developerName) el.textContent = cfg.developerName; });
+    document.querySelectorAll(".support-link").forEach(el => {
+      if (cfg.supportEmail) { el.href = "mailto:" + cfg.supportEmail; el.textContent = cfg.supportEmail; }
+    });
+  </script>
+</body>
+</html>

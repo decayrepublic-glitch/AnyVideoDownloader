@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Palette -->
+    <color name="primary">#4F46E5</color>
+    <color name="primary_variant">#3730A3</color>
+    <color name="secondary">#7C3AED</color>
+    <color name="secondary_variant">#5B21B6</color>
+    <color name="success">#10B981</color>
+    <color name="warning">#F59E0B</color>
+    <color name="danger">#EF4444</color>
+
+    <color name="card_background">#FAFAFA</color>
+    <color name="card_stroke">#E5E7EB</color>
+    <color name="chip_bg">#EEF2FF</color>
+    <color name="speed_badge_bg">#ECFDF5</color>
+    <color name="speed_badge_text">#059669</color>
+</resources>

@@ -1,0 +1,17 @@
+name = "avd-paddle-billing"
+main = "src/index.js"
+compatibility_date = "2026-12-07"
+
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true
+
+# Public client-side Live values (safe to expose in browser HTML).
+# NEVER put secrets here; set them securely with:
+#   npx wrangler secret put PADDLE_API_KEY
+#   npx wrangler secret put PADDLE_WEBHOOK_SECRET
+[vars]
+PADDLE_CLIENT_TOKEN = "live_9e26c339b2f14c6b910c6a34f47"
+PADDLE_PRICE_ID = "pri_01m8mjcn80rddmw3erztdc4mhf"

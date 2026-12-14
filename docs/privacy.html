@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Any Video Downloader</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="config.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./">Any Video Downloader</a>
+      <nav class="nav-links">
+        <a href="./">Home</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="refund.html">Refunds</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="legal-doc">
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> December 14, 2026<br />
+      <strong>Operator:</strong> <span class="dev-name">Beethoven Hrangkhawl</span></p>
+
+      <h2>1. On-Device Media Processing</h2>
+      <p>
+        Any Video Downloader processes pasted URLs and downloads media directly on your Android device. We do not
+        operate a backend server that logs your download URLs or downloaded files. Your download history is stored
+        locally on your device only.
+      </p>
+
+      <h2>2. Pro License Purchases &amp; Verification</h2>
+      <p>
+        Payments for the $4.99 Pro Lifetime upgrade are processed by <strong>Paddle.com</strong> as our Merchant of
+        Record. We do not receive or store your credit card or payment details. When you activate Pro inside the App,
+        the App sends only your Paddle Transaction ID (<code>txn_...</code>) over HTTPS to our verification endpoint
+        to confirm payment status with Paddle.
+      </p>
+
+      <h2>3. Advertising (Free Edition Only)</h2>
+      <p>
+        Builds of the Free Edition that include ads may use Yandex Mobile Ads (with mediated partners such as Unity
+        Ads), which may collect device identifiers (such as the Android Advertising ID) and diagnostic data in
+        accordance with their respective privacy policies. Pro users do not see ads.
+      </p>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <p>
+        You can clear your local download history at any time from the Downloads tab or by uninstalling the App.
+        For billing or transaction records handled by Paddle, please refer to Paddle's Privacy Policy or contact us.
+      </p>
+
+      <h2>5. Contact</h2>
+      <p>
+        For privacy questions or data requests, email
+        <a class="support-link" href="mailto:hrangkhawlbeethoven17@gmail.com">hrangkhawlbeethoven17@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> <span class="dev-name">Beethoven Hrangkhawl</span></div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="refund.html">Refund Policy</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const cfg = window.AVD_CONFIG || {};
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+    document.querySelectorAll(".dev-name").forEach(el => { if (cfg.developerName) el.textContent = cfg.developerName; });
+    document.querySelectorAll(".support-link").forEach(el => {
+      if (cfg.supportEmail) { el.href = "mailto:" + cfg.supportEmail; el.textContent = cfg.supportEmail; }
+    });
+  </script>
+</body>
+</html>

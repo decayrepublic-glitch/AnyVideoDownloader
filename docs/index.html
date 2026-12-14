@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Any Video Downloader — Offline Media Utility for Android</title>
+  <meta name="description" content="Download and organize your personal, Creative Commons, and direct-link video and audio files offline on Android. Free edition or $4.99 one-time lifetime Pro unlock." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+  <script src="config.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./">Any Video Downloader</a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="refund.html">Refunds</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Save Your Videos &amp; Audio Offline on Android</h1>
+      <p>
+        Any Video Downloader is a lightweight, on-device Android media utility powered by open-source
+        <code>yt-dlp</code> and <code>FFmpeg</code>. Save direct media links, personal archives, and
+        authorized Creative Commons videos directly to your Android Downloads folder — with zero third-party link proxies.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="#pricing">Get Lifetime Pro — $4.99</a>
+        <a id="btn-download-apk" class="btn btn-secondary" href="#pricing">Download Free APK</a>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2 class="section-title">Built for Speed, Quality &amp; Privacy</h2>
+      <p class="section-sub">Everything runs locally on your Android device — your pasted links never pass through third-party extractor servers.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>100% On-Device Processing</h3>
+          <p>Media extraction and MP4/MP3 muxing run directly on your phone using bundled FFmpeg and yt-dlp.</p>
+        </div>
+        <div class="card">
+          <h3>Video &amp; MP3 Audio Extraction</h3>
+          <p>Save videos up to 4K (Pro) or extract clean MP3 audio tracks up to 320kbps with background download notifications.</p>
+        </div>
+        <div class="card">
+          <h3>Android Scoped Storage Ready</h3>
+          <p>Exports cleanly to your device's public Downloads folder via MediaStore so files appear immediately in your player or gallery.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 class="section-title">Simple, Transparent Pricing</h2>
+      <p class="section-sub">Start free, or upgrade once to unlock lifetime Pro access — no recurring subscription.</p>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <span class="badge">FREE</span>
+          <h3>Free Edition</h3>
+          <div class="price">$0</div>
+          <div class="price-note">Free forever</div>
+          <ul class="feature-list">
+            <li>Up to 720p video downloads</li>
+            <li>MP3 audio extraction</li>
+            <li>Background foreground service downloads</li>
+            <li>Android Share Sheet integration</li>
+          </ul>
+          <a id="btn-free-apk" class="btn btn-secondary" href="#" style="text-align:center;">Download on GitHub</a>
+        </div>
+
+        <div class="price-card featured">
+          <span class="badge">ONE-TIME LIFETIME</span>
+          <h3>Any Video Downloader Pro</h3>
+          <div class="price">$4.99</div>
+          <div class="price-note">One-time payment (USD) • Lifetime access • No subscription</div>
+          <ul class="feature-list">
+            <li>Everything in Free</li>
+            <li>4K &amp; 1080p high-resolution downloads</li>
+            <li>100% ad-free experience</li>
+            <li>Instant license activation via Transaction ID</li>
+          </ul>
+
+          <div id="buy-section">
+            <button id="btn-buy" class="btn" type="button" style="width:100%;">Unlock Lifetime Pro — $4.99</button>
+            <div id="error-msg" class="error-text hidden"></div>
+          </div>
+
+          <div id="success-section" class="hidden">
+            <h3 style="margin-top:0;color:#4ade80;">Payment Complete!</h3>
+            <p style="font-size:13px;color:#94a3b8;margin-bottom:8px;">
+              Tap below to activate Pro inside the Android app, or copy your Transaction ID:
+            </p>
+            <div id="txn-display" class="txn-box"></div>
+            <a id="btn-open-app" class="btn" href="#" style="width:100%;text-align:center;margin-bottom:8px;">Open App &amp; Activate Pro</a>
+            <button id="btn-copy" class="btn btn-secondary" type="button" style="width:100%;">Copy Transaction ID</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="card" style="max-width:760px;margin:0 auto;text-align:center;">
+        <h3>Contact &amp; Support</h3>
+        <p style="margin-bottom:12px;">
+          Need help activating your Pro license, have a billing question, or want to report a bug?
+        </p>
+        <p>
+          Email: <a id="support-email-link" href="mailto:hrangkhawlbeethoven17@gmail.com">hrangkhawlbeethoven17@gmail.com</a>
+          &nbsp;•&nbsp; Operated by <span id="developer-name">Beethoven Hrangkhawl</span>
+        </p>
+        <p style="margin-top:10px;font-size:12px;">
+          Intended for lawful personal use only (your own uploads, Creative Commons media, or content you have permission to save).
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> <span id="footer-dev">Beethoven Hrangkhawl</span> — Any Video Downloader</div>
+      <div class="footer-links">
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="refund.html">Refund Policy</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const cfg = window.AVD_CONFIG || {};
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+    if (cfg.developerName) {
+      document.getElementById("developer-name").textContent = cfg.developerName;
+      document.getElementById("footer-dev").textContent = cfg.developerName;
+    }
+    if (cfg.supportEmail) {
+      const emailLink = document.getElementById("support-email-link");
+      emailLink.href = "mailto:" + cfg.supportEmail;
+      emailLink.textContent = cfg.supportEmail;
+    }
+    if (cfg.githubReleasesUrl) {
+      document.getElementById("btn-download-apk").href = cfg.githubReleasesUrl;
+      document.getElementById("btn-free-apk").href = cfg.githubReleasesUrl;
+    }
+
+    const errorEl = document.getElementById("error-msg");
+    const buySection = document.getElementById("buy-section");
+    const successSection = document.getElementById("success-section");
+    const txnDisplay = document.getElementById("txn-display");
+    const openAppBtn = document.getElementById("btn-open-app");
+    const copyBtn = document.getElementById("btn-copy");
+
+    function showError(msg) {
+      errorEl.textContent = msg;
+      errorEl.classList.remove("hidden");
+    }
+
+    function showSuccess(txnId) {
+      buySection.classList.add("hidden");
+      successSection.classList.remove("hidden");
+      txnDisplay.textContent = txnId;
+      openAppBtn.href = "anyvideodownloader://activate?txn=" + encodeURIComponent(txnId);
+      copyBtn.onclick = () => {
+        navigator.clipboard?.writeText(txnId);
+        copyBtn.textContent = "Copied!";
+      };
+    }
+
+    if (!cfg.paddleClientToken || !cfg.paddlePriceId) {
+      showError("Checkout is currently being configured. Please check back shortly.");
+    } else {
+      Paddle.Initialize({
+        token: cfg.paddleClientToken,
+        ...(cfg.pwCustomerId ? { pwCustomer: { id: cfg.pwCustomerId } } : {}),
+        eventCallback: (event) => {
+          if (event?.name === "checkout.completed" && event?.data?.transaction_id) {
+            showSuccess(event.data.transaction_id);
+          }
+        },
+      });
+
+      document.getElementById("btn-buy").addEventListener("click", () => {
+        Paddle.Checkout.open({
+          items: [{ priceId: cfg.paddlePriceId, quantity: 1 }],
+          settings: { variant: "one-page", theme: "dark" },
+        });
+      });
+    }
+  </script>
+</body>
+</html>

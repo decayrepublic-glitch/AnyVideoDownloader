@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Refund Policy — Any Video Downloader</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="config.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./">Any Video Downloader</a>
+      <nav class="nav-links">
+        <a href="./">Home</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="refund.html">Refunds</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="legal-doc">
+      <h1>Refund &amp; Cancellation Policy</h1>
+      <p><strong>Effective Date:</strong> December 14, 2026<br />
+      <strong>Operator:</strong> <span class="dev-name">Beethoven Hrangkhawl</span></p>
+
+      <h2>1. One-Time Purchase (No Recurring Billing)</h2>
+      <p>
+        <strong>Any Video Downloader Pro ($4.99 USD)</strong> is a one-time lifetime purchase. There is no recurring
+        subscription and you will never be automatically billed again, so no subscription cancellation is needed.
+      </p>
+
+      <h2>2. 14-Day Refund Policy</h2>
+      <p>
+        All purchases are processed by <strong>Paddle.com</strong> (our Merchant of Record). If you are not satisfied
+        with Any Video Downloader Pro, you may request a full refund within <strong>14 days</strong> of your purchase
+        date, in accordance with Paddle's Buyer Terms.
+      </p>
+
+      <h2>3. How to Request a Refund</h2>
+      <ul>
+        <li>Reply to your Paddle email receipt or use the Paddle support link included in your receipt, <strong>or</strong></li>
+        <li>Email us at <a class="support-link" href="mailto:hrangkhawlbeethoven17@gmail.com">hrangkhawlbeethoven17@gmail.com</a> with your Paddle Transaction ID (<code>txn_...</code>) and purchase email.</li>
+      </ul>
+      <p>
+        Once a refund is approved, Paddle processes the refund back to your original payment method, and the refunded
+        Transaction ID will no longer activate Pro features.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> <span class="dev-name">Beethoven Hrangkhawl</span></div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="refund.html">Refund Policy</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const cfg = window.AVD_CONFIG || {};
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+    document.querySelectorAll(".dev-name").forEach(el => { if (cfg.developerName) el.textContent = cfg.developerName; });
+    document.querySelectorAll(".support-link").forEach(el => {
+      if (cfg.supportEmail) { el.href = "mailto:" + cfg.supportEmail; el.textContent = cfg.supportEmail; }
+    });
+  </script>
+</body>
+</html>
